@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FinSteps — walk more, grow your aquarium</title>
+<meta name="description" content="FinSteps turns your daily steps into a living aquarium. Private by design: everything stays on your iPhone.">
+<style>
+  :root {
+    --ink: #16323f;
+    --ink-soft: #4a6b7a;
+    --sea: #1b7fa8;
+    --sea-deep: #0f5d7d;
+    --surface: #ffffff;
+    --wash: #eef7fb;
+    --line: #d3e6ef;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    padding: 0 20px 80px;
+    background: linear-gradient(180deg, #d9eef8 0%, var(--wash) 40%, #ffffff 100%);
+    min-height: 100vh;
+    color: var(--ink);
+    font: 400 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif;
+  }
+  .wrap { max-width: 640px; margin: 0 auto; }
+  header { padding: 92px 0 0; text-align: center; }
+  .mark { font-size: 62px; line-height: 1; }
+  h1 { font-size: 42px; line-height: 1.1; margin: 20px 0 12px; letter-spacing: -.03em; }
+  .tagline { font-size: 20px; color: var(--ink-soft); margin: 0 auto 40px; max-width: 460px; }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 26px 26px 8px;
+    margin-bottom: 28px;
+  }
+  h2 { font-size: 18px; margin: 0 0 12px; letter-spacing: -.01em; }
+  p { margin: 0 0 18px; }
+  .links { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-bottom: 44px; }
+  .links a {
+    background: var(--sea); color: #fff; text-decoration: none;
+    font-weight: 600; font-size: 16px;
+    padding: 12px 24px; border-radius: 999px;
+  }
+  .links a.ghost { background: transparent; color: var(--sea); border: 1px solid var(--line); }
+  footer { text-align: center; color: var(--ink-soft); font-size: 15px; margin-top: 20px; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#e8f2f7; --ink-soft:#9db8c6; --sea:#5cc4ee; --sea-deep:#8bd7f5;
+            --surface:#12242e; --wash:#0b1920; --line:#22414f; }
+    body { background: linear-gradient(180deg, #10303f 0%, var(--wash) 40%, #081319 100%); }
+    .links a { color: #06222e; }
+    .links a.ghost { color: var(--sea); }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="mark" aria-hidden="true">🐠</div>
+  <h1>FinSteps</h1>
+  <p class="tagline">Walk more. Grow an aquarium. Your steps feed the fish.</p>
+</header>
+
+<div class="links">
+  <a href="./support.html">Support</a>
+  <a class="ghost" href="./privacy.html">Privacy Policy</a>
+</div>
+
+<div class="card">
+  <h2>Private by design</h2>
+  <p>FinSteps reads one thing — your step count — and it never leaves your iPhone. No accounts, no analytics, no ads, and no servers of our own. The only network connection the app makes is to Apple, to process subscription purchases.</p>
+</div>
+
+<footer>
+  <p>Made by Michael Curtis · <a href="mailto:mjcurtis1030@gmail.com">mjcurtis1030@gmail.com</a></p>
+</footer>
+
+</div>
+</body>
+</html>
